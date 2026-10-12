@@ -13,7 +13,7 @@ function Home() {
 
       <div style={{ maxWidth: "720px", marginTop: "28px" }}>
         <VideoPlayer
-          url="https://youtu.be/4nFYQ1JUGAI?si=UGlfRXwObv1MUZNk"
+          url="https://www.youtube.com/watch?v=Q6x0xnI0uCg&list=PLfoXk6zZrMAUeI8dwnyVGBigVnCw8jgIg"
           controls
         />
       </div>
