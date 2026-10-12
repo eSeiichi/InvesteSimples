@@ -1,6 +1,7 @@
 from fastapi import APIRouter, Depends, HTTPException, status
 from fastapi.security import OAuth2PasswordRequestForm
 from sqlalchemy.orm import Session
+from sqlalchemy.exc import IntegrityError
 
 from app.dependencies import get_db, get_current_user
 from app.models.users import Usuario
@@ -30,7 +31,12 @@ def register(user: UserCreate, db: Session = Depends(get_db)):
         senha_hash=hash_senha(user.senha),
         role=user.role,
     )
-    db.commit()
+    db.add(novo_usuario)
+    try:
+        db.commit()
+    except:
+        db.rollback()
+        raise HTTPException(status_code = 400, detail="Email ou username já cadastrado")
     db.refresh(novo_usuario)   # Atualiza o objeto com o ID gerado pelo banco
     return novo_usuario
 
