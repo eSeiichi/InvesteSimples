@@ -14,7 +14,7 @@ import { getAula } from "../../api/aulas";
 import type { Aula } from "../../types/Aula";
 import CourseSidebar from "../../components/Course/CourseSidebar/CourseSidebar";
 import AulaForm from "../../components/Course/CourseForm/AulaForm";
-import VideoPlayer from "../../Components/VideoPlayer/VideoPlayer";
+import VideoPlayer from "../../components/VideoPlayer/VideoPlayer";
 import {
   formatDuracao,
   formatNivel,

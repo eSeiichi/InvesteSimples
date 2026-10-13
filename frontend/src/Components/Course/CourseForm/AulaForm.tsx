@@ -110,7 +110,7 @@ function AulaForm({ aula, salvando, erro, onSubmit, onClose }: AulaFormProps) {
             </button>
 
             <button type="submit" className={styles.botaoSalvar} disabled={salvando}>
-              {salvando ? "Salvando..." : "Salvar curso"}
+              {salvando ? "Salvando..." : "Salvar"}
             </button>
           </div>
         </CustomForm>

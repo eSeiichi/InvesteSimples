@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import VideoPlayer from "../../Components/VideoPlayer/VideoPlayer";
+import VideoPlayer from "../../components/VideoPlayer/VideoPlayer";
 
 function Home() {
   return (

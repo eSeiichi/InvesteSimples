@@ -10,7 +10,7 @@ import {
   FaPlus,
 } from "react-icons/fa";
 import CourseSidebar from "../../components/Course/CourseSidebar/CourseSidebar";
-import VideoPlayer from "../../Components/VideoPlayer/VideoPlayer";
+import VideoPlayer from "../../components/VideoPlayer/VideoPlayer";
 import {
   duracaoTotal,
   formatDuracao,
